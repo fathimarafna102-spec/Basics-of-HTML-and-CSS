@@ -1,0 +1,29 @@
+*{
+    margin: o;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial,  sans-serif;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+form{
+    background: burlywood;
+    width: 350px;
+    padding:25px;
+    border-radius: 8px;
+    box-shadow: black;
+}
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+}
+label{
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
