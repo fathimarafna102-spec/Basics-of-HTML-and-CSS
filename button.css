@@ -1,0 +1,21 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    height: 200vh;
+}
+.main{
+    text-align: center;
+}
+.floting-button{
+    position: fixed;
+    bottom: 100px;
+    right: 100px;
+    width: 100px;
+    height: 100px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 10%;
+
+    font-size:30;
+}

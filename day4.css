@@ -1,0 +1,27 @@
+.floating-container{
+    position: fixed;
+    width: 100px;
+    height: 100px;
+    bottom: 20px;
+    right:20px;
+}
+.floating-button{
+    width: 600px;
+    height: 600px;
+    font-size: 30px;
+    
+}
+.float-element{
+    display: block;
+    width: 50px;
+    height:50px;
+    background:white;
+    color: black;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 50px;
+    margin-bottom: 10px;
+}
+.material-icons{
+    line-height: 50px;
+}
